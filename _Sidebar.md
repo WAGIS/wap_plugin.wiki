@@ -3,7 +3,7 @@
   * [Installation](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#installation#installation)
     * [Install from QGIS Database](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#installation#install-from-QGIS-database)
     * [Install from zip file](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#installation#install-from-zip-file)
-* [Output](#output)
+  * [Output](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#installation#output)
 * [Tutorials](https://github.com/WAGIS/wap_plugin/wiki/Tutorials)
   * [Preliminaries](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#preliminaries)
     * [Tabs Descriptions](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#tabs-descriptions)
