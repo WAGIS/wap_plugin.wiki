@@ -5,7 +5,7 @@
     * [Install from zip file](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#installation#install-from-zip-file)
 * [Output](#output)
 * [Tutorials](https://github.com/WAGIS/wap_plugin/wiki/Tutorials)
-  * [Getting Started](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#getting-started)
+  * [Preliminaries](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#preliminaries)
     * [Tabs Descriptions](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#tabs-descriptions)
     * [Buttons and Text fields](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#buttons-and-text-fields)
   * [Login to Database](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#login-to-database)
