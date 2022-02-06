@@ -17,3 +17,4 @@
     * [Indicator Selection](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#indicator-selection)
     * [Formula Parameters](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#formula-parameters)
     * [Computing Indicator](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#computing-indicators)
+* [Troubleshooting](https://github.com/WAGIS/wap_plugin/wiki/Troubleshooting)
