@@ -1,6 +1,6 @@
 # Contents
 
-* [Getting Started](#getting-started)
+* [Preliminaries](#preliminaries)
     * [Tabs Descriptions](#tabs-descriptions)
     * [Buttons and Text fields](#buttons-and-text-fields)
 * [Login to Database](#login-to-database)
@@ -14,7 +14,7 @@
     * [Computing Indicator](#computing-indicators)
 
 
-## Getting Started
+## Preliminaries
 TODO: Description of the User Interface
 ### Tabs Descriptions
 ### Buttons and Text fields
