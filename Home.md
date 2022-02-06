@@ -1,4 +1,17 @@
-Welcome to the wap_plugin wiki! (Introduction to be added)
+## What is wap_plugin?
+The WAPlugin is a tool created on the open-source software QGIS to compute water accounting and crop water productivity indicators based on WaPOR data, the open-access remote sensing database from FAO. The plugin creates a bridge between WaPOR information and QGIS. It offers some tools to process and calculate the indicators, such as the overall consumed ratio, the depleted fraction, the overall field application ratio, etc. Most of these water accounting and productivity indicators reflect agriculture's impact on water resources. Hence, their analysis will help identify specific issues that can be addressed by policymakers, large scheme irrigation managers, river basin authorities, water professionals, among others.
+
+## What is wap_plugin For?
+The WAPlugin is a bridge that connects WaPOR, the free FAO portal, and QGIS, the open-source software, making the WaPOR data easy to access and providing the possibility to calculate water accounting and productivity indicators for agricultural purposes.
+
+## What Problem Does wap_plugin Solve?
+The WAPlugin facilitates the water accounting and productivity analysis by bringing together two powerful open-source platforms for the water and remote sensing community. The plugin reduces the time consuming and enables the easy access and processing of WaPOR data, making this less time consuming for GIS analysts. Furthermore, the indicators will support users by generating maps and reports for further assessment and evaluation, identifying the places of high and low irrigation efficiency and the crop and water productivity behaviour.
+
+## How does wap_plugin accomplish Its Goals?
+It is possible to access the WAPlugin as any other QGIS plugin. Moreover, it has two main features: the "WaPOR Catalog'' and the "Indicators Calculator". On the one hand, the first feature can bring data from WaPOR to QGIS, providing direct access to the entire catalogue. The selection will depend on the user specifications (date, location, parameter, resolution). The selected map data will appear on the canvas as a raster layer.
+
+On the other hand, the plugin's second feature allows calculating some of the essential water accounting and productivity indicators based on WaPOR data. As in the first feature, the user must specify the primary data like date, location, resolution and units. Depending on the indicator, the input data can also include information provided by the user, apart from the WaPOR data. Finally, the resulting indicator map will be added as a raster layer in the QGIS canvas, facilitating access to WaPOR data for QGIS users and providing compatibility with the QGIS tools for further processing.
+
 
 ## Resources
 
