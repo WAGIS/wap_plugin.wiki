@@ -7,17 +7,15 @@
 
 
 ## Installation
-The plugin can either be installed from [QGIS Database](#install-from-QGIS-database) or from a [zip file](#install-from-zip-file). The below sections had a detailed description of both installation types.
+The plugin can either be installed from [QGIS Database](#install-from-QGIS-database) or from a [zip file](#install-from-zip-file). The below sections had a detailed description of both installation types. These installation instructions are for QGIS version `3.16.14`. However, the steps are the same for most of the latest versions.
 
-#### Step 0: Download latest [QGIS](https://qgis.org/en/site/forusers/download.html) and Open it as Administrator as shown in the image below.
-This installation instruction is for QGIS version `3.16.14`. However, the steps are same for most of the latest versions.
+
+#### Step 0: Download the latest [QGIS](https://qgis.org/en/site/forusers/download.html) from the official site and install it.
 
 ## Install from QGIS Database
 This is the simplest and recommended method to install the plugin.
 
 #### Step 1: Open QGIS as Administrator as shown in the image below.
-This installation instruction is for QGIS version `3.16.14`. However, the steps are same for most of the latest versions.
-
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_open_qgis.png" width="640">
 
 #### Step 2: Open Plugin Manager from the QGIS window.
@@ -26,7 +24,7 @@ This installation instruction is for QGIS version `3.16.14`. However, the steps 
 #### Step 3: Go to `Settings` window and enable `Show also experimental plugins`. 
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_enable_exp.png" width="640">
 
-#### Step 4: Go to `Not Installed` window and type `WAPlugin` in the search area.
+#### Step 4: Go to the `Not Installed` window and type `WAPlugin` in the search area.
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_search_waplugin.png" width="640">
 
 #### Step 5: Check for any updates if available by clicking on the `Upgrade All` button.
@@ -46,7 +44,7 @@ This installation steps is to get the latest version that is not available in QG
 #### Step 2: Open Plugin Manager from the QGIS window.
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_open_manager.png" width="640">
 
-#### Step 3: Goto `Install from ZIP` window and browse the downloaded zip file.
+#### Step 3: Go to the `Install from ZIP` window and browse the downloaded zip file.
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_from_zip_window.png" width="640">
 
 #### Step 4: Next, click on `Install Plugin` button.
@@ -55,9 +53,9 @@ This installation steps is to get the latest version that is not available in QG
 #### Step 5: Click on `Yes` during the next prompt.
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_select_yes.png" width="640">
 
-This will install the plugin from the zip file. Please check the [Troubleshooting](https://github.com/WAGIS/wap_plugin/wiki/Troubleshooting) page to find fixes for most common issues.
+It will install the plugin from the zip file. Please check the [Troubleshooting](https://github.com/WAGIS/wap_plugin/wiki/Troubleshooting) page to find fixes for the most common issues.
 
 ## Output
-You should now find the WAPluing icon in the QGIS home window as shown in the figure below.
+You should now find the WAPluing icon in the QGIS home window, as shown in the figure below.
 <img src="https://github.com/WAGIS/wap_plugin/blob/master/img/installation/install_waplugin_icon.png" width="640">
 
