@@ -1,4 +1,4 @@
-# Contenct
+# Contents
 
 * [Indicator Calculator](#indicator-calculator)
     * [Indicator Selection](#indicator-selection)
@@ -10,3 +10,6 @@ TODO: The plugin filters rasters specific to the selected indicators. For the mo
 ### Indicator Selection
 ### Formula Parameters
 ### Computing Indicators
+
+***
+Goto [Top](#contents) or goto next page, [Tutorials](https://github.com/WAGIS/wap_plugin/wiki/Tutorials)
