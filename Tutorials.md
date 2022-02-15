@@ -22,7 +22,7 @@ This section gives a brief description of the user interface. Refer to the figur
 The interaction has several `tabs`. These `tabs` let you move from one feature to another. Each tab contains multiple `windows` for each sub-feature.
 
 #### Buttons and Text fields
-`Buttons` execute a function in the background. The `dropdown menus` help you choose one value from a set of valid values. Note that the dropdown menu can also be empty if no suitable value is available.
+`Buttons` execute a function in the background. The `dropdown menus` help you choose one value from a set of valid values. Note that the dropdown menu can also be empty if no suitable value is available. These `dropdown menus` values may also change in real-time depending on the previously selected values.
 
 ***
 Goto [Top](#contents) or goto next page, [Login to Database](https://github.com/WAGIS/wap_plugin/wiki/Login-to-database)
