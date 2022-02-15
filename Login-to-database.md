@@ -30,7 +30,8 @@ The API token is unique to each user and please do not share it or load it on un
 If the token is verified. You will get a confirmation with the message `API Token confirmed, access granted !`. If this does not work, make sure you have a stable internet connection.
 
 <img src="https://user-images.githubusercontent.com/30596797/154113828-ea4a67b7-23bd-401a-937a-49ec2577e2d4.png" width="480">
-<img src="https://user-images.githubusercontent.com/30596797/154113985-0b8f33d2-e765-4c36-9497-cce5586c991b.png" width="480">
+<img src="https://user-images.githubusercontent.com/30596797/154115640-7d7095a6-530d-4d5c-a5ff-2b928b37c31f.png" width="480">
+
 
 ## Saving Token
 The Button `Save Token` will permanently save the token in the dedicated PC so that you do not have to load it every time by logging into the account.
