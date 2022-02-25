@@ -57,7 +57,10 @@ Web -> QuickMapServices -> OSM -> OSM Standart
 #### `Canvas Extent` feature
 The `Canvas Extent` feature will take the current view in the QGIS canvas as shown in the example image below. If the selected dataset covers the entire canvas scope, its size will have the same extent as the canvas; else, it will download just the size that it has.
 
-<img src="https://user-images.githubusercontent.com/30596797/155736034-45b4c7f8-8b6a-454c-8622-7ec786b6f963.png" width="480">
+<img src="https://user-images.githubusercontent.com/30596797/155750635-d8677bdb-fabb-4e27-bd14-4cb19434fe9b.png" width="480">
+
+<img src="https://user-images.githubusercontent.com/30596797/155750622-027100a2-bfa9-4287-adaf-cc58459b130f.png" width="480">
+
 
 #### `Get Edges` feature
 This feature will give you the freedom to create a polygon over the area of interest. After creating the polygon, you also have the option to save it. Hence, you will have the option to download more rasters for the saved polygon of the area of interest. 
