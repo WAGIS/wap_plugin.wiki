@@ -6,8 +6,6 @@
   * [Output](https://github.com/WAGIS/wap_plugin/wiki/Getting-Started#output)
 * [Tutorials](https://github.com/WAGIS/wap_plugin/wiki/Tutorials)
   * [Preliminaries](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#preliminaries)
-    * [Tabs Descriptions](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#tabs-descriptions)
-    * [Buttons and Text fields](https://github.com/WAGIS/wap_plugin/wiki/Tutorials#buttons-and-text-fields)
   * [Login to Database](https://github.com/WAGIS/wap_plugin/wiki/Login-to-database)
   * [Interaction with catalogues](https://github.com/WAGIS/wap_plugin/wiki/Interaction-with-Catalogue)
   * [Indicator Calculator](https://github.com/WAGIS/wap_plugin/wiki/Indicator-Calculator)
