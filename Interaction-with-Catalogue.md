@@ -1,8 +1,11 @@
 # Contents
 
 * [Interaction with Catalogue](#interaction-with-catalogue)
-    * [Raster Download](#raster-download)
+    * [WaPOR Data Download](#wapor-data-download)
     * [Coordinate Selection](#coordinate-selection)
+        * [Canvas Extent feature](#canvas-extent-feature)
+        * [Get Edges feature](#get-edges-feature)
+    * [Raster Download](#raster-download)
     * [Loading Raster](#loading-raster)
 
 ## Interaction with catalogue
@@ -41,7 +44,7 @@ Note that the plugin by default saves the data with a default suffix as
 When everything is ready, the next step is to select the study area as explained in the next section.
 
 
-### Coordinate Selection and Raster Download
+### Coordinate Selection
 The study area selection can be done either using the `Canvas Extent` feature or using the `Get Edges` feature.
 
 It is recommended to use a background layer. `Tip:` Download the `QuickMapServices` plugin from the 'Manage and Install Plugins'. The two background layer options stand out for locating places.
@@ -75,7 +78,7 @@ Next, click on the `Save Polygon Co-ordinates` button. This will complete the po
 <img src="https://user-images.githubusercontent.com/30596797/155858366-d81e1d74-d305-42e5-908f-8d9cb2364cb0.png" width="720">
 
 
-#### Download the raster
+### Raster Download
 Click on the “Download” button and wait to be fully loaded (check the load bar at the bottom of the window). Depending on the size of the raster file, the download might take from a few seconds to several minutes. Make sure, you have a stable internet connection. Once the download is complete, the progress bar below indicates the completion.
 
 ### Loading Raster
