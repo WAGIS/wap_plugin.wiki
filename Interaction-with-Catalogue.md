@@ -11,17 +11,15 @@ The `WaPOR Catalog` feature creates the direct connection between the WaPOR port
 ### WaPOR Data Download
 #### Step 1: Goto `WaPOR Catalog` tab and for `Workspace` param, choose `WAPOR_2`.
 This step connects with the entire database of the WaPOR portal. Note that downloading data works only if the login is successful.
-<img src="url" width="480">
+
+<img src="https://user-images.githubusercontent.com/30596797/155857949-2c1db06f-744a-4007-96f0-cc29a1aea050.png" width="360">
 
 #### Step 2: Set `Level Filter` param to either level 1 (250m resolution), level 2 (100m resolution), or level 3 (30m resolution) based on the requirement
-<img src="url" width="480">
 
 #### Step 3: The `Time Filter` param select the time frame of the dataset. They can either be (annual, monthly, dekadal, or daily).
-<img src="url" width="480">
 
 #### Step 4: Select the `Country Filter` from the list.
 The list will only have the countries/areas available for the selected data level. Note that for Level 1 and 2, the list has countries whereas for Level 3, the list has some areas of the African and Middle Eastern countries.
-<img src="url" width="480">
 
 #### Step 5: Select the `Raster Type` from the list.
 Again, note that the available datasets in the list strictly depends on the previous selections.
@@ -32,11 +30,12 @@ Again, note that the available datasets in the list strictly depends on the prev
 It is recommended to store all the rasters in the same folder. If not, the indicator calculations might not find the required rasters.
 
 #### Step 8: Indicate the `Name` as you prefer. 
-Note that the plugin by default saves the data with a default suffix as,
+Note that the plugin by default saves the data with a default suffix as
 ```
 [Name]_[level]_[place]_[raster type][time filter].tif
 ```
-<img src="url" width="480">
+
+<img src="https://user-images.githubusercontent.com/30596797/155857985-e06f2518-fa22-4e38-a020-de9b61de56d6.png" width="360">
 
 
 When everything is ready, the next step is to select the study area as explained in the next section.
@@ -54,16 +53,27 @@ or
 Web -> QuickMapServices -> OSM -> OSM Standart
 ```
 
+<img src="https://user-images.githubusercontent.com/30596797/155858104-4ca12a57-4092-4126-a687-4110d8e0c075.png" width="720">
+
 #### `Canvas Extent` feature
 The `Canvas Extent` feature will take the current view in the QGIS canvas as shown in the example image below. If the selected dataset covers the entire canvas scope, its size will have the same extent as the canvas; else, it will download just the size that it has.
 
-<img src="https://user-images.githubusercontent.com/30596797/155750635-d8677bdb-fabb-4e27-bd14-4cb19434fe9b.png" width="480">
+<img src="https://user-images.githubusercontent.com/30596797/155750635-d8677bdb-fabb-4e27-bd14-4cb19434fe9b.png" width="720">
 
-<img src="https://user-images.githubusercontent.com/30596797/155750622-027100a2-bfa9-4287-adaf-cc58459b130f.png" width="480">
+<img src="https://user-images.githubusercontent.com/30596797/155750622-027100a2-bfa9-4287-adaf-cc58459b130f.png" width="720">
 
 
 #### `Get Edges` feature
 This feature will give you the freedom to create a polygon over the area of interest. After creating the polygon, you also have the option to save it. Hence, you will have the option to download more rasters for the saved polygon of the area of interest. 
+
+Uncheck the `Use Canvas Extent` option and click on the `Get Edges` button. This will let you select multiple points on the map which together forms a region as shown in the figure below.
+
+<img src="https://user-images.githubusercontent.com/30596797/155858246-96b2a4a6-b951-4ce2-a650-00c2c9ccb0b0.png" width="720">
+
+Next, click on the `Save Polygon Co-ordinates` button. This will complete the polygon and prints some useful information on the plugin as shown in the figure below. Note that the polygon is also temporarily saved to use multiple times. You can use the `Reset Tool` button to select a different polygon.
+
+<img src="https://user-images.githubusercontent.com/30596797/155858366-d81e1d74-d305-42e5-908f-8d9cb2364cb0.png" width="720">
+
 
 #### Download the raster
 Click on the “Download” button and wait to be fully loaded (check the load bar at the bottom of the window). Depending on the size of the raster file, the download might take from a few seconds to several minutes. Make sure, you have a stable internet connection. Once the download is complete, the progress bar below indicates the completion.
